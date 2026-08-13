@@ -40,14 +40,7 @@ class VatCheckerClient:
         include_vat_number: bool = True,
         extra_params: Optional[Mapping[str, Any]] = None,
     ) -> ApiResponse:
-        """
-        Call GET /v2/check.
-
-        Auth is sent via the `apikey` header (preferred by vatcheckapi).
-        - access_key=None with include_access_key=True uses the configured key.
-        - include_access_key=False omits the key (missing-auth negative tests).
-        - include_vat_number=False omits vat_number (missing-param negative tests).
-        """
+       
         params: dict[str, Any] = {}
         headers: dict[str, str] = {}
 
